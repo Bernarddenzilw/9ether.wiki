@@ -1,1 +1,0 @@
-Ether stage 1 : scientist : Bernard Denzil Wilkes Age 33 
